@@ -1,3 +1,5 @@
+本项目fork自Quantum-Links/TunShiTianDi.Godot，基于原仓库构建NAS上可运行的docker版本
+
 # 《吞食天地》HD-2D 版
 
 **林克斯制作的非官方同人作品** · 简体中文 / 繁體中文 · 单人回合制角色扮演 · Godot 4.8
