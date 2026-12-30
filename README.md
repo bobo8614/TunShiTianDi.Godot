@@ -4,7 +4,7 @@
 ```
 services:
   tstd-hd2d-web:
-    image: docker pull ghcr.io/bobo8614/tunshitiandi-godot:latest
+    image: docker pull ghcr.io/bobo8614/tstd-hd2d-web:latest
     container_name: tstd-hd2d-web
     restart: unless-stopped
     ports:
