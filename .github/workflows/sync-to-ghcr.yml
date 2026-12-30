@@ -78,7 +78,7 @@ jobs:
         run: |
           set -euo pipefail
 
-          TARGET="ghcr.io/${OWNER}/tunshitiandi-godot"
+          TARGET="ghcr.io/${OWNER}/tstd-hd2d-web"
           mapfile -t TARS < <(find "$RUNNER_TEMP/image" -maxdepth 1 -name '*.tar' -type f | sort)
           if [ "${#TARS[@]}" -eq 0 ]; then
             echo "没有找到 .tar 镜像包，请确认 Release 附件是 docker save 导出的 tar 文件"; exit 1
